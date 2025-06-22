@@ -1,0 +1,19 @@
+void collides (centipede[][2], line[], int i, bool goingdown)
+{
+	
+	if (centipede[i][y]>928)
+		goingdown = 0;
+	else if (centipede[i][y]<768 && !goingdown)
+		goingdown = 1;
+		
+	if (goingdown)
+	{
+		centipede[i][y] += boxPixelsY;
+		line[i] = !line[i];
+	}
+	else	
+	{
+		centipede[i][y] -= boxPixelsY
+		line[i]=!=line[i];	
+	}
+}
